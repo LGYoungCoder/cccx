@@ -1,0 +1,11 @@
+node_modules
+.npm-cache
+.claude
+.playwright-mcp
+dist
+dist-electron
+.vite
+*.log
+.tmp-codex-schema
+coverage
+.DS_Store
